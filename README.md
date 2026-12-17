@@ -10,7 +10,7 @@ Your mission is to develop an innovative solution that addresses **one** of the 
 
 Each mission contains multiple objectives. Teams may choose to address one or more objectives based on their registered technologies, technical expertise and proposed solution.
 
-[Challenge Tracks](#challenge-tracks) • [PS 01: Stark](#ps-01--stark-protocol-reality-under-threat) • [PS 02: Avengers](#ps-02--avengers-protocol-the-last-sanctuary) • [PS 03: Wakanda](#ps-03--wakanda-protocol-the-broken-signal) • [Guidelines](#general-guidelines) • [Deliverables](#expected-deliverables) • [Rounds](#event-rounds)
+[Challenge Tracks](#challenge-tracks) • [PS 01: Stark](#ps-01--stark-protocol-reality-under-threat) • [PS 02: Avengers](#ps-02--avengers-protocol-the-last-sanctuary) • [PS 03: Wakanda](#ps-03--wakanda-protocol-the-broken-signal) • [Guidelines](#general-guidelines) • [Deliverables](#expected-deliverables) • [Rounds](#event-rounds) • [Judging Criteria](#recommended-final-judging-criteria)
 
 </div>
 
@@ -128,6 +128,18 @@ Develop a solution that restores communication between disconnected realities wh
 | **Round 2** | **PROJECT MULTIVERSE** | Develop your solution |
 | **Round 3** | **THE DOOM PROTOCOL** | Adapt your solution to an unexpected crisis |
 | **Round 4** | **SAVE THE MULTIVERSE** | Demonstrate and present your final solution |
+
+---
+
+## Recommended Final Judging Criteria
+
+| Criteria | Maximum Marks |
+| :--- | :---: |
+| Innovation and Creativity | 5 |
+| Presentation and Clarity | 3 |
+| Adaptability to the Doomsday Twist | 6 |
+| Technical Implementation and Feasibility | 6 |
+| **Total** | **20** |
 
 ---
 
